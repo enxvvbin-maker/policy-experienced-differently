@@ -1,0 +1,6 @@
+{
+  "name": "정책 시선 탐구실",
+  "description": "하나의 정책을 둘러싼 다양한 이해관계자의 관점을 AI로 가상 탐색하고, 실제 사실 및 당사자 목소리와 구분해 검토하는 사회과 정책 탐구 수업 도구",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
